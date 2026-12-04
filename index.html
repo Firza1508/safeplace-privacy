@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kebijakan Privasi Safeplace</title>
+<style>
+:root{--bg:#f6f1e7;--card:#fffdf8;--ink:#26332c;--muted:#5d6b63;--accent:#3f7a5c;--line:#ddd5c4}
+@media (prefers-color-scheme:dark){:root{--bg:#18211c;--card:#1f2b25;--ink:#e8efe9;--muted:#a3b3a9;--accent:#7fc6a0;--line:#33443b}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Georgia,"Times New Roman",serif}
+main{max-width:720px;margin:0 auto;padding:40px 20px 72px}
+h1{font-size:2rem;line-height:1.25;margin:0 0 .25rem}
+h2{font-size:1.25rem;margin:2.2rem 0 .6rem;color:var(--accent)}
+p,li{max-width:68ch}
+.meta{color:var(--muted);margin:0 0 1.5rem}
+.note{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);padding:14px 18px;border-radius:6px}
+table{width:100%;border-collapse:collapse;background:var(--card);font-size:.95rem}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--bg)}
+.scroll{overflow-x:auto}
+a{color:var(--accent)}
+</style>
+</head>
+<body>
+<main>
+<h1>Kebijakan Privasi Safeplace</h1>
+<p class="meta">Berlaku sejak 5 Desember 2026 &middot; Pengembang: Firza Rasikh &middot; Paket aplikasi: com.firzarasikh.safeplace</p>
+
+<p>Safeplace adalah aplikasi Android untuk berbagi cerita, mencatat suasana hati, dan mendapat dukungan antar pengguna. Halaman ini menjelaskan data apa yang kami simpan, untuk apa, dan hak kamu atas data tersebut.</p>
+
+<div class="note"><strong>Penting:</strong> Safeplace bukan layanan medis, psikologi, atau konseling profesional. Aplikasi ini tidak mendiagnosis atau mengobati gangguan apa pun.</div>
+
+<h2>1. Data yang kami kumpulkan</h2>
+<div class="scroll">
+<table>
+<tr><th>Data</th><th>Tujuan</th><th>Disimpan di</th></tr>
+<tr><td>Alamat email (Gmail) dan kata sandi</td><td>Mendaftar, masuk, verifikasi email, dan atur ulang kata sandi. Kata sandi dikelola Firebase Authentication dan tidak dapat dibaca oleh pengembang.</td><td>Firebase Authentication</td></tr>
+<tr><td>Nama samaran</td><td>Identitas yang tampil ke pengguna lain. Email tidak ditampilkan di aplikasi.</td><td>Cloud Firestore</td></tr>
+<tr><td>Utas, komentar, dukungan, dan buletin</td><td>Ditampilkan kepada pengguna lain yang sudah masuk, bersama nama samaranmu.</td><td>Cloud Firestore</td></tr>
+<tr><td>Pesan ke Safebot</td><td>Dikirim ke layanan AI (Firebase AI Logic / Google Gemini) untuk menghasilkan balasan.</td><td>Diproses layanan Google</td></tr>
+<tr><td>Catatan suasana hati, pengaturan, pengingat, dan riwayat donasi</td><td>Fitur pribadi di dalam aplikasi.</td><td>Penyimpanan lokal perangkatmu</td></tr>
+</table>
+</div>
+
+<h2>2. Bagaimana data digunakan</h2>
+<ul>
+<li>Menjalankan fitur aplikasi: akun, utas, komentar, dukungan, buletin, dan Safebot.</li>
+<li>Mengirim email verifikasi dan email atur ulang kata sandi.</li>
+<li>Menjaga keamanan dan mencegah penyalahgunaan layanan.</li>
+</ul>
+<p>Kami tidak menjual data pribadimu dan tidak menampilkan iklan pihak ketiga di dalam aplikasi.</p>
+
+<h2>3. Apa yang terlihat oleh pengguna lain</h2>
+<p>Isi utas, komentar, dukungan, dan buletin yang kamu tulis dapat dilihat oleh pengguna Safeplace lain bersama nama samaranmu. <strong>Jangan menulis data pribadi</strong> seperti nama asli, alamat, nomor telepon, atau informasi yang dapat mengidentifikasi dirimu atau orang lain.</p>
+
+<h2>4. Layanan pihak ketiga</h2>
+<p>Safeplace memakai layanan Google Firebase (Authentication, Cloud Firestore, dan Firebase AI Logic). Data yang kamu kirim melalui fitur terkait diproses oleh Google sesuai kebijakan privasi Google. Server layanan tersebut dapat berada di luar Indonesia.</p>
+
+<h2>5. Penyimpanan dan keamanan</h2>
+<p>Data akun dan konten komunitas disimpan selama akunmu aktif atau sampai kamu meminta penghapusan. Kami memakai aturan keamanan database agar hanya pengguna yang sudah masuk yang dapat membaca konten, dan hanya pemilik konten yang dapat mengubah atau menghapusnya. Tidak ada sistem yang sepenuhnya bebas risiko, sehingga kami tidak dapat menjamin keamanan mutlak.</p>
+
+<h2>6. Hak dan pilihanmu</h2>
+<ul>
+<li>Mengubah nama samaran melalui menu Edit Profil.</li>
+<li>Menghapus utasmu sendiri melalui menu di riwayat profil.</li>
+<li>Meminta penghapusan akun dan seluruh datamu dengan menghubungi kami lewat email di bawah. Kami akan memprosesnya dalam waktu yang wajar.</li>
+<li>Menghapus data lokal dengan menghapus data aplikasi atau mencopot pemasangan.</li>
+</ul>
+
+<h2>7. Anak-anak</h2>
+<p>Safeplace ditujukan bagi pengguna berusia 13 tahun ke atas. Kami tidak dengan sengaja mengumpulkan data dari anak di bawah 13 tahun. Jika kamu orang tua dan menemukan akun anakmu, hubungi kami untuk menghapusnya.</p>
+
+<h2>8. Bantuan darurat</h2>
+<p>Jika kamu atau orang di sekitarmu dalam bahaya atau memiliki pikiran untuk menyakiti diri sendiri, segera hubungi layanan <strong>119 ekstensi 8</strong> (layanan kesehatan jiwa Kementerian Kesehatan, gratis) atau datang ke IGD, puskesmas, atau rumah sakit terdekat. Untuk keadaan darurat lain, hubungi <strong>112</strong>.</p>
+
+<h2>9. Perubahan kebijakan</h2>
+<p>Kebijakan ini dapat diperbarui. Tanggal berlaku di bagian atas halaman akan ikut diubah. Penggunaan aplikasi setelah perubahan berarti kamu menyetujui kebijakan yang baru.</p>
+
+<h2>10. Kontak</h2>
+<p>Pertanyaan atau permintaan penghapusan data: <a href="mailto:firzarasikh@gmail.com">firzarasikh@gmail.com</a></p>
+</main>
+</body>
+</html>
